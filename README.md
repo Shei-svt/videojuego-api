@@ -124,7 +124,6 @@ videojuego-api/
 ├── src/
 │   ├── controllers/
 │   ├── routes/
-│   ├── services/
 │   ├── data/
 │   │   ├── database.js
 │   │   └── database.json
